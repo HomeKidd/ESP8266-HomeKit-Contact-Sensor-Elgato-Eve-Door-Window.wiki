@@ -31,13 +31,13 @@ _**Note:** If pairing fails, you can unpower your device, repower it, and start 
  <br/> 
 
 # Reset Times Opened
-The sensor works the same as an original [Elgato EVE Motion](https://www.evehome.com/en/eve-motion).</br>
+The sensor works the same as an original [Elgato EVE Door & Window](https://www.evehome.com/en/eve-door-window).</br>
 You can see how many times the door was opened within the Eve app. When You need to reset this count, click the blue I button on the bottom right corner and hit Reset!
 
 For more settings please download [Elgato EVE app](https://itunes.apple.com/app/elgato-eve/id917695792)!</br>
 
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Contact-Sensor-Elgato-Eve-Door-Window/raw/master/images/eve_setup.PNG" width="350"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Contact-Sensor-Elgato-Eve-Door-Window/raw/master/images/eve_setup.PNG" width="700"/> </br></br>
 
 # Reset
 
