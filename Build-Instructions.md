@@ -43,6 +43,8 @@ main.bin
 # Installation without OTA
 
 **Please DONT use the Firmware update button when using it without OTA, it may brick the ESP and re-flashing is needed!!!!**
+
+
 Download **main.bin** file from [Releases](https://github.com/HomeKidd/ESP8266-HomeKit-Contact-Sensor-Elgato-Eve-Door-Window/releases/latest), [rboot.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/rboot.bin) and [blank_config.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/blank_config.bin).
 
 Then, continue with point 2 of [Installation with OTA](#installation-with-ota) replacing **otaboot.bin** with **main.bin**, and ignore OTA configuration part. 
