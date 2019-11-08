@@ -35,7 +35,7 @@ This sensor has Over-The-Air firmware update function. Updating to the latest re
 
 **Important! If you installed it without OTA, please ignore this button because it will set ESP to boot from BOOT(1) instead of BOOT(0) _(normal boot)_ and it will cause to brick the ESP and erasing and re-flashing needed!** I'm still working on the fix to hide the Firmware update toggle when non-OTA version installed!
 
-<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Contact-Sensor-Elgato-Eve-Door-Window/raw/master/images/Firmware.PNG" width="500"/> </br></br>
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Contact-Sensor-Elgato-Eve-Door-Window/raw/master/images/Firmware.PNG" width="350"/> </br></br>
 
 
 # Reset Times Opened
