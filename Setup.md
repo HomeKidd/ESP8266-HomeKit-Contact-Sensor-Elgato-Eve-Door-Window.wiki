@@ -30,6 +30,14 @@ Also You can scan this HomeKit QR code:
 _**Note:** If pairing fails, you can unpower your device, repower it, and start HomeKit setup again (Wifi settings keep configured)_
  <br/> 
 
+# Firmware Update
+This sensor has Over-The-Air firmware update function. Updating to the latest release can be done within [Elgato EVE app](https://itunes.apple.com/app/elgato-eve/id917695792)!</br>
+
+**Important! If you installed it without OTA, please ignore this button because it will set ESP to boot from BOOT(1) instead of BOOT(0) _(normal boot)_ and it will cause to brick the ESP and erasing and re-flashing needed!** I'm still working on the fix to hide the Firmware update toggle when non-OTA version installed!
+
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Contact-Sensor-Elgato-Eve-Door-Window/raw/master/images/Firmware.PNG" width="500"/> </br></br>
+
+
 # Reset Times Opened
 The sensor works the same as an original [Elgato EVE Door & Window](https://www.evehome.com/en/eve-door-window).</br>
 You can see how many times the door was opened within the Eve app. When You need to reset this count, click the blue I button on the bottom right corner and hit Reset!
