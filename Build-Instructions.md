@@ -38,11 +38,13 @@ main.bin
 
 **_Note:_** _If installation fails, you must start all process again from step 2._
 
-![OTA Config image](https://raw.githubusercontent.com/RavenSystem/ravensystem-media/master/OTA_config.png)
+<img src="https://github.com/HomeKidd/ESP8266-HomeKit-Contact-Sensor-Elgato-Eve-Door-Window/raw/master/images/custom_ota.PNG" width="350"/> </br></br>
+
+**_Note2:_** _LCM-xxxx UI will looks different because my custom version is still under development._
 
 # Installation without OTA
 
-**Please DONT use the Firmware update button when using it without OTA, it may brick the ESP and re-flashing is needed!!!!**
+**Please DONT use the Firmware update button when using it without OTA, it may brick the ESP and re-flashing is needed!!!! It will be fixed as soon as possible 😄**
 
 
 Download **main.bin** file from [Releases](https://github.com/HomeKidd/ESP8266-HomeKit-Contact-Sensor-Elgato-Eve-Door-Window/releases/latest), [rboot.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/rboot.bin) and [blank_config.bin](https://github.com/SuperHouse/esp-open-rtos/raw/master/bootloader/firmware_prebuilt/blank_config.bin).
