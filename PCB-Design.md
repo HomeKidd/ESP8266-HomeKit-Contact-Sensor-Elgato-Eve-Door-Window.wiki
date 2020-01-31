@@ -19,7 +19,7 @@ The PCB has an USB connection for powering the module _and/or_ one 5V/GND input!
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
 [SS14](http://s.click.aliexpress.com/e/Mi1dYwiy)<br/>
 [USB connector](http://s.click.aliexpress.com/e/_rxdiYi)<br/>
-[5.08 Screw terminal](http://s.click.aliexpress.com/e/_sonaIO)
+[5.08 Screw terminal](http://s.click.aliexpress.com/e/_sonaIO)<br/>
 [Door Sensor NC ](http://s.click.aliexpress.com/e/_sn6ohc)
 
 |  Prefix |     Value     |    Package    |
