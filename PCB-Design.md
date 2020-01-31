@@ -15,10 +15,11 @@ The PCB has an USB connection for powering the module _and/or_ one 5V/GND input!
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
-[4.5x4.5 button](http://s.click.aliexpress.com/e/5xBIqlWu)<br/>
+[4.5x4.5 button](http://s.click.aliexpress.com/e/_sf0SIO)<br/>
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
 [SS14](http://s.click.aliexpress.com/e/Mi1dYwiy)<br/>
-[USB connector](http://s.click.aliexpress.com/e/mcJVO79O)<br/>
+[USB connector](http://s.click.aliexpress.com/e/_rxdiYi)<br/>
+[5.08 Screw terminal](http://s.click.aliexpress.com/e/_sonaIO)
 [Door Sensor NC ](http://s.click.aliexpress.com/e/CtE47VyU)
 
 |  Prefix |     Value     |    Package    |
