@@ -17,26 +17,25 @@ The PCB has an USB connection for powering the module _and/or_ one 5V/GND input!
 [AMS1117-3.3](http://s.click.aliexpress.com/e/25h0rqkC)<br/>
 [4.5x4.5 button](http://s.click.aliexpress.com/e/5xBIqlWu)<br/>
 [2.54mm header](http://s.click.aliexpress.com/e/NN7BW6q4)<br/>
-[BSS138](http://s.click.aliexpress.com/e/rMmcWusg)<br/>
+[SS14](http://s.click.aliexpress.com/e/Mi1dYwiy)<br/>
 [USB connector](http://s.click.aliexpress.com/e/mcJVO79O)<br/>
+[Door Sensor NC ](http://s.click.aliexpress.com/e/CtE47VyU)
 
 |  Prefix |     Value     |    Package    |
 |  -------------  |  -------------  |  -------------  |
 |  R1  |  10K Ω   |  SMD 0805   |
 |  R2   |  10K Ω   |  SMD 0805   |
 |  R3   |  10K Ω   |  SMD 0805   |
-| R4   |  10K Ω   |  SMD 0805   |
 |  C1   | 100nF   |  SMD 0805   |
 |  C2   |  10uF   |  SMD 0805   |
 |  C3   |  10uF   |  SMD 0805   |
 |  C4   |  100nF   |  SMD 0805   |
-|  C5   |  10V 1000uF   |  SMD 8x10   |
-|  IC1   |  AMS1117-3.3   |  SOT223   |
-|  Q1   |  BSS138   |  SOT23-3   |
-|  U1   |  DC adapter   |  5.5x2.1mm jack   |
-|  Reset   |  Tactile Touch Key   |  SMD 6.1x3.7mm   |
+|  D1   |  SS14   |  SOD-123F   |
+|  U1   |  AMS1117-3.3   |  SOT223   |
+|  Reset   |  Tactile Button   |  4.5x4.5x6mm 90 degree   |
 |  Serial   |  2.54mm 4P header   | (optional)   |
-|  WS2812B   |  JST 3 pin female  | WS2812b connector   |
+|  Input   |  2 pin screw terminal  | 5.08mm   |
+|  USB   |  USB female connector  | microUSB-5P-5.9-M   |
 
 ❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=265907) using this link!** ❗️❗️❗️
 
