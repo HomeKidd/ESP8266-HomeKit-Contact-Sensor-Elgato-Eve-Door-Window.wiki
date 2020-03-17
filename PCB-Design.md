@@ -4,6 +4,10 @@ I've designed a _simple_ PCB for ESP8266 boards.<br/>
 The board dimensions are 45mm x 18mm, and compatible with ESP-12E/F and ESP-07S boards.<br/><br/>
 The PCB has an USB connection for powering the module _and/or_ one 5V/GND input! 
 
+
+❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=354368) using this link!** ❗️❗️❗️
+
+
 **Download PCB files from [here](https://github.com/HomeKidd/ESP8266-HomeKit-Contact-Sensor-Elgato-Eve-Door-Window/raw/master/images/HomeKid_Door_1.1.0_Gerber.zip)!**
 
 ![](https://github.com/HomeKidd/ESP8266-HomeKit-Contact-Sensor-Elgato-Eve-Door-Window/raw/master/images/pcb_front.png)
@@ -38,7 +42,7 @@ The PCB has an USB connection for powering the module _and/or_ one 5V/GND input!
 |  Input   |  2 pin screw terminal  | 5.08mm   |
 |  USB   |  USB female connector  | microUSB-5P-5.9-M   |
 
-❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=265907) using this link!** ❗️❗️❗️
+❗️❗️❗️**Order PCBs from PCBWay and You will get [5$ DISCOUNT](https://www.pcbway.com/setinvite.aspx?inviteid=354368) using this link!** ❗️❗️❗️
 
 
 ------
