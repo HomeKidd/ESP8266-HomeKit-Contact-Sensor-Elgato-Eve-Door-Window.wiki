@@ -15,6 +15,8 @@ The PCB has an USB connection for powering the module _and/or_ one 5V/GND input!
 
 ## Parts needed for PCB
 
+[Hot Air Soldering Gun](https://s.click.aliexpress.com/e/_dSfhnwg)<br/>
+
 [ESP12F/E](http://s.click.aliexpress.com/e/tYpdwzsk)<br/>
 [SMD 0805 resistors](http://s.click.aliexpress.com/e/4hCSevX6)<br/>
 [SMD 0805 capacitors](http://s.click.aliexpress.com/e/4gOb5eGu)<br/>
