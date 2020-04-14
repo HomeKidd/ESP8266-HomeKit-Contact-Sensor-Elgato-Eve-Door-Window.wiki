@@ -11,7 +11,7 @@
 * Flash Mode DIO _(or QIO, depending on your module)_
 * 0x0000 rboot.bin
 * 0x1000 blank_config.bin
-* 0x2000 ledstrip.bin _(or otaboot.bin/main.bin)_
+* 0x2000 main.bin _(or otaboot.bin)_
 * 40MHz
 
 # Installation with OTA
